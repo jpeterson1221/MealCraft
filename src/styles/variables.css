@@ -1,0 +1,14 @@
+:root {
+  --ion-color-primary: #2b9af3;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-secondary: #1b6fb0;
+  --ion-color-accent: #ffd54f;
+  --mc-primary: #2b9af3;
+  --mc-secondary: #1b6fb0;
+  --mc-accent: #ffd54f;
+  --mc-background: #fbfcfe;
+  --mc-surface: #ffffff;
+  --mc-text: #0f1724;
+  --mc-muted: #6b7280;
+  --ion-safe-area-top: 0px;
+}

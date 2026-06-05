@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Goals</title>
+  <link rel="stylesheet" href="./src/pages/goals.css?v=1.0.0">
+</head>
+
+<body>
+  <section>
+    <h2>Goals</h2>
+
+    <div class="card">
+      <label>Daily Calories
+        <input id="goalCalories" type="number" />
+      </label>
+
+      <label>Macro mode
+        <select id="macroMode">
+          <option value="g">Grams</option>
+          <option value="%">Percent</option>
+        </select>
+      </label>
+
+      <div id="macroInputs" class="form-row">
+        <div class="macro-input">
+          <label for="goalProtein">Protein</label>
+          <input id="goalProtein" type="number" placeholder="grams" />
+        </div>
+        <div class="macro-input">
+          <label for="goalCarbs">Carbs</label>
+          <input id="goalCarbs" type="number" placeholder="grams" />
+        </div>
+        <div class="macro-input">
+          <label for="goalFats">Fats</label>
+          <input id="goalFats" type="number" placeholder="grams" />
+        </div>
+      </div>
+
+      <div id="otherNutrients" class="form-row">
+        <div class="macro-input">
+          <label for="goalSodium">Sodium (mg)</label>
+          <input id="goalSodium" type="number" placeholder="mg" />
+        </div>
+        <div class="macro-input">
+          <label for="goalSugars">Sugars (g)</label>
+          <input id="goalSugars" type="number" placeholder="grams" />
+        </div>
+      </div>
+
+
+      <div id="saveBtn">
+        <button id="saveGoals" class="btn">Save Goals</button>
+      </div>
+    </div>
+
+    <div id="goalProgress" class="card">
+      <h3>Progress</h3>
+      <div id="progressCards" class="grid"></div>
+    </div>
+  </section>
+</body>
+
+</html>

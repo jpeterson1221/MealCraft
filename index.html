@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MealCraft</title>
+
+  <!-- Ionic core + Chart.js -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@ionic/core/css/ionic.bundle.css" />
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+  <script nomodule src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+
+  <!-- Local styles with cache-buster -->
+  <link rel="stylesheet" href="./src/styles/variables.css?v=1.0.0" />
+  <link rel="stylesheet" href="./src/styles/styles.css?v=1.0.0" />
+  <link rel="stylesheet" href="./app.css">
+</head>
+
+<body>
+  <ion-app>
+    <ion-header translucent>
+      <ion-toolbar>
+        <ion-title class="title">MealCraft</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <div class="tabs">
+      <ion-grid>
+        <ion-row>
+          <ion-col size="3">
+            <a href="#/" class="tab active" onclick="setActive(this)">Dashboard</a>
+          </ion-col>
+          <ion-col size="3">
+            <a href="#/log" class="tab" onclick="setActive(this)">Log</a>
+          </ion-col>
+          <ion-col size="3">
+            <a href="#/plans" class="tab" onclick="setActive(this)">Plans</a>
+          </ion-col>
+          <ion-col size="3">
+            <a href="#/goals" class="tab" onclick="setActive(this)">Goals</a>
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+    </div>
+
+    <script>
+      function setActive(tab) {
+        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+      }
+    </script>
+
+    <div id="page-root" role="main" aria-live="polite"></div>
+    </ion-content>
+
+    <ion-footer translucent>
+      <ion-toolbar></ion-toolbar>
+    </ion-footer>
+  </ion-app>
+
+  <script type="module" src="./src/app.js?v=1.0.0"></script>
+</body>
+
+</html>

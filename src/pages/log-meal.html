@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log Meal</title>
+  <link rel="stylesheet" href="./src/pages/log-meal.css?v=1.0.0">
+</head>
+
+<body>
+  <section>
+    <h2>Log Meal</h2>
+    <div class="card">
+      <label>Meal name
+        <input id="mealName" placeholder="e.g., Chicken Bowl" />
+      </label>
+      <label>Meal type
+        <select id="mealType" aria-label="Meal type">
+          <option>Breakfast</option>
+          <option>Lunch</option>
+          <option>Dinner</option>
+          <option>Snack</option>
+        </select>
+      </label>
+      <div id="addBtn">
+        <button id="addFoodBtn" class="btn">Add Food</button>
+      </div>
+    </div>
+
+    <div id="foodItems"></div>
+
+    <div id="foodSearchContainer" class="searchCard">
+      <h3>Add Food</h3>
+      <input id="foodSearch" type="text" placeholder="Search foods..." class="search-input" aria-label="Search foods" />
+      <div id="quickAdd" class="grid"></div>
+      <div class="searchContainerBtn">
+        <button id="addNewFoodBtn" class="btn">Add New Food</button>
+        <button id="closeSearchBtn" class="btn" style="margin-left:8px;">Close</button>
+      </div>
+    </div>
+
+    <div class="saveContainerBtn">
+      <button id="saveMeal" class="btn">Save Meal</button>
+      <button id="cancel" class="btn">Cancel</button>
+    </div>
+
+    <div id="foodEditModal" class="modal" role="dialog" aria-modal="true" aria-label="Edit food">
+      <div class="content">
+        <h3 id="foodEditTitle">Add Food</h3>
+        <label>Name<input id="cf-name" /></label>
+        <label>Serving<label><input id="cf-serving" /></label></label>
+        <label>Quantity<input id="cf-qty" type="number" min="0.01" step="0.01" value="1" /></label>
+        <div class="form-row small">
+          <input id="cf-cal" placeholder="Calories" type="number" />
+          <input id="cf-prot" placeholder="Protein" type="number" />
+          <input id="cf-carbs" placeholder="Carbs" type="number" />
+          <input id="cf-fats" placeholder="Fats" type="number" />
+        </div>
+        <div id="saveCancelBtn">
+          <button id="cf-save" class="btn">Add to Meal</button>
+          <button id="cf-cancel" class="btn">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+
+</html>

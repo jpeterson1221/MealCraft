@@ -1,0 +1,70 @@
+:root {
+    --app-primary: #4CAF50;
+    --app-accent: #2e7d32;
+    --tab-bg: #ffffff;
+    --tab-active: var(--app-primary);
+    --tab-inactive: #777;
+    --header-title-size: 24px;
+  }
+  
+  body {
+    background: #f8f8f8;
+    font-family: "Inter", "Roboto", sans-serif;
+  }
+  
+  ion-header {
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  
+  ion-title.title {
+    font-size: var(--header-title-size);
+    font-weight: 700;
+    text-align: center;
+    color: var(--app-primary);
+    letter-spacing: -0.5px;
+    padding: 8px 0;
+  }
+  
+  .tabs {
+    background: var(--tab-bg);
+    padding: 12px 0;
+    border-bottom: 1px solid #e4e4e4;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  
+  .tabs ion-row {
+    text-align: center;
+  }
+  
+  .tab {
+    display: block;
+    padding: 10px 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--tab-inactive);
+    border-radius: 8px;
+    transition: 0.2s ease;
+  }
+  
+  .tab.active {
+    color: var(--tab-active);
+    background: rgba(76, 175, 80, 0.12);
+  }
+  
+  .tab:hover {
+    background: rgba(0,0,0,0.05);
+  }
+  
+  #page-root {
+    padding: 16px;
+    min-height: calc(100vh - 140px);
+    overflow-y: auto;
+    max-height: calc(100vh - 200px);
+  }
+  
+  ion-footer {
+    border-top: 1px solid #dcdcdc;
+    background: white;
+  }

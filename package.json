@@ -1,0 +1,10 @@
+{
+  "name": "mealcraft",
+  "version": "1.0.0",
+  "description": "Ionic vanilla JS MealCraft app - localStorage persistence",
+  "scripts": {
+    "start": "npx http-server -c-1 -p 8080"
+  },
+  "author": "Yasir Salman",
+  "license": "MIT"
+}

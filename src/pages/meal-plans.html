@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meal Plan</title>
+  <link rel="stylesheet" href="./src/pages/meal-plans.css?v=1.0.0">
+</head>
+<body>
+  <section>
+    <h2>Meal Plans</h2>
+    <div id="planContainer">
+      <div id="addplanContainer">
+        <div class="card">
+          <h3>Your Plans</h3>
+          <ul id="plansList" class="list"></ul>
+          <button id="newPlanBtn" class="btn">New Plan</button>
+        </div>
+      </div>
+      <div id="editplanContainer">
+        <div class="card">
+          <h3>Plan Editor</h3>
+          <div id="planEditor">
+            <div class="small">Select a plan to edit.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="planModal" class="modal">
+      <div class="content">
+        <h3>Create Plan</h3>
+        <label>Plan Name<input id="planName" /></label>
+        <div class="small">Available meals</div>
+        <div id="availableMeals" class="list"></div>
+        <div id="saveCancel">
+          <button id="savePlan" class="btn">Save Plan</button>
+          <button id="cancelPlan" class="btn">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
